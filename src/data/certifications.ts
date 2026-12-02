@@ -1,6 +1,16 @@
 export const certifications = [
   {
-    title: 'AWS Certified Solutions Architect - Associate',
+    title: 'GitHub Actions (GH-200)',
+    issuer: 'GitHub / Microsoft',
+    description:
+      'Workflow automation with GitHub Actions, including CI/CD pipelines, reusable workflows, custom actions, runners, and secure automation at enterprise scale.',
+    skills: ['GitHub Actions', 'CI/CD', 'Automation', 'Workflows', 'Runners', 'Security'],
+    logo: '/images/certs/gh-actions.png',
+    credentialUrl: 'https://learn.microsoft.com/en-us/credentials/certifications/github-actions/',
+    credentialLabel: 'Certification details',
+  },
+  {
+    title: 'AWS Solutions Architect - Associate',
     issuer: 'Amazon Web Services',
     description:
       'Experience designing and supporting AWS-based infrastructure, ECS services, CI/CD workflows, IAM configurations, and production cloud environments.',
