@@ -11,9 +11,9 @@ import { projects } from '../data/projects';
       backend development, and applied software architecture.
     </p>
 
-    <div class="grid grid-2">
+    <div class="projects-list">
       {projects.map((project) => (
-        <article class="card project-card">
+        <article class="project-card">
           <div class="project-card-top">
             <h3>{project.title}</h3>
             {project.category && <span class="project-badge">{project.category}</span>}
