@@ -102,11 +102,8 @@ a {
   display: inline-block;
 }
 
-/* Section navigation stays within reach while browsing the portfolio. */
+/* Section navigation sits above the profile in normal document flow. */
 .site-header {
-  position: sticky;
-  top: 12px;
-  z-index: 20;
   margin-top: 12px;
   margin-bottom: 12px;
 }
@@ -196,7 +193,7 @@ a {
 
 section[id],
 #profile-name {
-  scroll-margin-top: 112px;
+  scroll-margin-top: 24px;
 }
 
 @media (max-width: 800px) {
@@ -212,11 +209,6 @@ section[id],
 
   .site-nav-link {
     padding-inline: 12px;
-  }
-
-  section[id],
-  #profile-name {
-    scroll-margin-top: 210px;
   }
 }
 
