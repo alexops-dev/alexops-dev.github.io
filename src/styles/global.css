@@ -193,16 +193,34 @@ a {
 }
 
 .site-nav-priority {
+  --nav-pulse-base: rgba(255, 255, 255, 0.025);
+  --nav-pulse-peak: rgba(255, 255, 255, 0.04);
   border-color: rgba(131, 166, 255, 0.26);
+  animation: nav-background-pulse 12s ease-in-out 2;
+}
+
+/* Keep hover feedback steady without restarting the arrival animation. */
+.site-nav-priority:hover {
+  --nav-pulse-base: rgba(131, 166, 255, 0.12);
+  --nav-pulse-peak: rgba(131, 166, 255, 0.12);
 }
 
 .site-nav-priority svg {
   color: var(--accent);
 }
 
-/* Two slow text-only cycles draw attention on arrival, then settle. */
+/* Text and background brighten together twice, then return to normal. */
 .site-nav-priority span {
   animation: nav-text-pulse 12s ease-in-out 2;
+}
+
+@keyframes nav-background-pulse {
+  0%, 100% {
+    background-color: var(--nav-pulse-base);
+  }
+  50% {
+    background-color: var(--nav-pulse-peak);
+  }
 }
 
 @keyframes nav-text-pulse {
@@ -250,6 +268,7 @@ section[id],
     transition: none;
   }
 
+  .site-nav-priority,
   .site-nav-priority span {
     animation: none;
   }
