@@ -1,22 +1,30 @@
-<section class="hero">
-  <div class="hero-bg"></div>
+---
+import ContactLinks from './ContactLinks.astro';
 
+const skills = ['AWS', 'Terraform', 'GitHub Actions', 'Docker & Kubernetes', 'Python & Bash', 'Elasticsearch', 'Kibana', 'Grafana'];
+---
+
+<section class="hero" aria-labelledby="profile-name">
   <div class="container hero-content">
-    <span class="eyebrow">DevOps • Cloud • Backend development • Infrastructure as Code</span>
+    <img
+      class="hero-portrait"
+      src="/images/alexandra-baga.jpeg"
+      alt="Alexandra Baga"
+      width="640"
+      height="640"
+      fetchpriority="high"
+    />
 
-    <h1>
-      Cloud & DevOps engineer.
-      Building and maintaining production systems on AWS with Terraform.
-    </h1>
+    <div class="hero-profile">
+      <h1 id="profile-name">Alexandra Baga</h1>
+      <p class="hero-title">DevOps &amp; Observability Cloud Engineer</p>
+      <p class="hero-summary">Supporting cloud operations, improving CI/CD, and automating everyday engineering work.</p>
 
-    <p>
-      I build and improve AWS infrastructure, CI/CD workflows, Terraform-based environments,
-      and backend integrations with a strong focus on maintainability and production reliability.
-    </p>
+      <ul class="hero-skills" aria-label="Core technologies" role="list">
+        {skills.map((skill) => <li>{skill}</li>)}
+      </ul>
 
-    <div class="button-row">
-      <a class="button primary" href="#projects">View projects</a>
-      <a class="button secondary" href="#contact">Contact</a>
+      <ContactLinks />
     </div>
   </div>
 </section>

@@ -1,0 +1,27 @@
+---
+import { education } from '../data/education';
+---
+
+<section id="education">
+  <div class="container">
+    <span class="eyebrow">Education</span>
+    <h2>Academic background</h2>
+
+    <div class="education-list">
+      {education.map((item) => (
+        <article class="education-card">
+          <div class="education-heading">
+            <img class="education-logo" src={item.logo} alt={`${item.institution} logo`} width="56" height="56" loading="lazy" />
+            <div>
+              <h3>{item.institution}</h3>
+              <p class="education-years"><time datetime={item.start}>{item.start}</time>–<time datetime={item.end}>{item.end}</time></p>
+            </div>
+          </div>
+          <p class="education-degree">{item.degree}</p>
+          <p class="education-grade">Final grade: {item.grade}</p>
+          <p class="education-subjects">{item.subjects}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
