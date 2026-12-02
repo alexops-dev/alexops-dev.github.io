@@ -197,11 +197,11 @@ a {
   gap: 28px;
 }
 
-/* Center incomplete rows while preserving the certification priority order. */
+/* Keep certification rows left-aligned in priority order. */
 .certifications-list {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 28px;
 }
 
@@ -347,16 +347,14 @@ a {
 
 
 /* About: a full-width introduction above three borderless skill columns. */
-#about .about-content {
-  max-width: 1016px;
-}
-
 #about .about-overview p {
   max-width: none;
   margin-bottom: 0;
 }
 
 #about .about-columns {
+  max-width: 1016px;
+  margin-inline: auto;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 28px;

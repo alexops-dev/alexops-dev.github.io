@@ -57,6 +57,8 @@ export const certifications = [
     logo: '/images/certs/scrum_alliance_logo.jpeg',
     credentialUrl: 'https://learn.microsoft.com/',
   },
+  // Temporarily hidden. Remove this block comment to show the card again.
+  /*
   {
     title: 'AWS Certified Cloud Practitioner',
     issuer: 'Amazon Web Services',
@@ -66,4 +68,5 @@ export const certifications = [
     logo: '/images/certs/aws-logo.png',
     credentialUrl: 'https://www.credly.com/badges/04752089-48f0-4af3-afc6-c42cce0012e5/public_url',
   },
+  */
 ];
