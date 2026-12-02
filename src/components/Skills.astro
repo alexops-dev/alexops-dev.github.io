@@ -1,25 +1,63 @@
+---
+const skillGroups = [
+  {
+    title: 'DevOps & Observability',
+    categories: [
+      { label: 'CI/CD', technologies: 'GitHub Actions, reusable workflows, container builds, deployment automation, security scanning, rollbacks' },
+      { label: 'Observability', technologies: 'Elasticsearch, Kibana, Grafana, Amazon CloudWatch, OpenSearch; monitoring, alerting, troubleshooting' },
+      { label: 'Containers & systems', technologies: 'Docker, Kubernetes, Linux' },
+      { label: 'Automation & delivery', technologies: 'Bash scripting, Python automation, Git, production releases' },
+      { label: 'Earlier CI/CD tooling', technologies: 'Concourse, Jenkins, AWS CodeCommit' },
+    ],
+  },
+  {
+    title: 'Cloud & Infrastructure',
+    categories: [
+      { label: 'AWS', technologies: 'ECS Fargate, EKS, EC2, Lambda, S3, RDS, IAM, ALB, SNS' },
+      { label: 'Infrastructure as Code', technologies: 'Terraform, reusable modules, provisioning and configuration across environments' },
+      { label: 'Cloud foundations', technologies: 'Networking, identity and access management, cloud architecture and documentation' },
+      { label: 'Additional cloud experience', technologies: 'Azure, GCP' },
+      { label: 'Operations', technologies: 'Production support, environment management, operational improvements' },
+    ],
+  },
+  {
+    title: 'Software, Data & AI',
+    categories: [
+      { label: 'Languages', technologies: 'Python, Bash, SQL, TypeScript, JavaScript' },
+      { label: 'Backend', technologies: 'REST APIs, FastAPI, Django, Flask, Node.js' },
+      { label: 'Databases', technologies: 'PostgreSQL, MySQL, NoSQL' },
+      { label: 'Data engineering', technologies: 'Databricks, Azure Data Factory, Apache Spark, data ingestion, transformation and validation' },
+      { label: 'AI & ML', technologies: 'Amazon Bedrock, SageMaker, Vertex AI, Azure AI, PyTorch, NumPy; prototype development' },
+      { label: 'Frontend & testing', technologies: 'React, Angular, HTML/CSS, Pytest, TDD' },
+    ],
+  },
+];
+---
+
 <section id="skills">
   <div class="container">
     <span class="eyebrow">Skills</span>
-    <h2>Core stack</h2>
+    <h2>Technical skills</h2>
 
-    <div class="grid grid-2">
-      <div class="card">
-        <h3>Cloud</h3>
-        <p>AWS, networking, IAM, ECS, monitoring, infrastructure design</p>
-      </div>
-      <div class="card">
-        <h3>IaC</h3>
-        <p>Terraform, modular infrastructure, environment management</p>
-      </div>
-      <div class="card">
-        <h3>CI/CD</h3>
-        <p>GitHub Actions, deployment workflows, release automation</p>
-      </div>
-      <div class="card">
-        <h3>Backend</h3>
-        <p>Python, REST APIs, testing, integration engineering</p>
-      </div>
+    <div class="skills-columns">
+      {skillGroups.map((group) => (
+        <article class="skills-area">
+          <h3>{group.title}</h3>
+          <dl>
+            {group.categories.map((category) => (
+              <div class="skills-category">
+                <dt>{category.label}</dt>
+                <dd>{category.technologies}</dd>
+              </div>
+            ))}
+          </dl>
+        </article>
+      ))}
     </div>
+
+    <p class="skills-additional">
+      <strong>Additional experience:</strong> C/C++, Java, IoT and embedded systems,
+      ESP32, ARM Cortex, FPGA, Jira, Confluence, Jupyter Notebook.
+    </p>
   </div>
 </section>

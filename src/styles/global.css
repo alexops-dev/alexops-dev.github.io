@@ -337,13 +337,14 @@ a {
 }
 
 
-/* About: a full-width introduction above three borderless skill columns. */
+/* About and Skills share borderless columns and typography. */
 #about .about-overview p {
   max-width: none;
   margin-bottom: 0;
 }
 
-#about .about-columns {
+#about .about-columns,
+#skills .skills-columns {
   max-width: 1016px;
   margin-inline: auto;
   display: grid;
@@ -352,24 +353,60 @@ a {
   margin-top: 32px;
 }
 
-#about .about-area {
+#about .about-area,
+#skills .skills-area {
   min-width: 0;
 }
 
-#about .about-area h3 {
+#about .about-area h3,
+#skills .skills-area h3 {
   margin-bottom: 12px;
   font-size: 1.05rem;
   line-height: 1.3;
 }
 
-#about .about-area p {
+#about .about-area p,
+#skills .skills-area dd {
   margin: 0;
   font-size: 0.92rem;
   line-height: 1.65;
 }
 
 @media (max-width: 800px) {
-  #about .about-columns {
+  #about .about-columns,
+  #skills .skills-columns {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+#skills .skills-area dl {
+  margin: 0;
+}
+
+#skills .skills-category + .skills-category {
+  margin-top: 16px;
+}
+
+#skills .skills-area dt {
+  margin-bottom: 4px;
+  color: var(--text);
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+#skills .skills-area dd {
+  color: var(--muted);
+}
+
+#skills .skills-additional {
+  max-width: 1016px;
+  margin: 28px auto 0;
+  font-size: 0.85rem;
+  line-height: 1.65;
+}
+
+#skills .skills-additional strong {
+  color: var(--text);
+  font-weight: 600;
 }
