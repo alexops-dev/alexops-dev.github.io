@@ -186,6 +186,26 @@ a {
   border-color: rgba(131, 166, 255, 0.35);
 }
 
+/* Make the two primary skill shortcuts recognizable on arrival. */
+.site-nav-highlight {
+  gap: 7px;
+  color: #c9d8ff;
+  background: rgba(131, 166, 255, 0.16);
+  border-color: rgba(131, 166, 255, 0.6);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.site-nav-highlight svg {
+  flex-shrink: 0;
+}
+
+.site-nav-highlight:hover,
+.site-nav-highlight:focus-visible {
+  color: var(--text);
+  background: rgba(131, 166, 255, 0.26);
+  border-color: var(--accent);
+}
+
 .site-nav-link:focus-visible,
 .site-brand:focus-visible {
   outline: 2px solid var(--accent);

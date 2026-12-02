@@ -1,8 +1,8 @@
 ---
 const sections = [
   { href: '#about', label: 'About' },
-  { href: '#certifications', label: 'Certifications' },
-  { href: '#skills', label: 'Skills' },
+  { href: '#certifications', label: 'Certifications', icon: 'M12 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10ZM8 12l-1 9 5-3 5 3-1-9' },
+  { href: '#skills', label: 'Skills', icon: 'm8 8-4 4 4 4m8-8 4 4-4 4M14 5l-4 14' },
   { href: '#projects', label: 'Projects' },
   { href: '#education', label: 'Education' },
   { href: '#research', label: 'Research' },
@@ -22,8 +22,13 @@ const sections = [
 
     <nav class="site-nav" aria-label="Main navigation">
       {sections.map((section) => (
-        <a class="site-nav-link" href={section.href}>
-          {section.label}
+        <a class:list={['site-nav-link', { 'site-nav-highlight': Boolean(section.icon) }]} href={section.href}>
+          {section.icon && (
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d={section.icon} />
+            </svg>
+          )}
+          <span>{section.label}</span>
         </a>
       ))}
     </nav>
