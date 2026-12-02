@@ -186,18 +186,6 @@ a {
   border-color: rgba(131, 166, 255, 0.35);
 }
 
-.site-nav-contact {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #0a1120;
-}
-
-.site-nav-contact:hover {
-  background: #a1bcff;
-  border-color: #a1bcff;
-  color: #0a1120;
-}
-
 .site-nav-link:focus-visible,
 .site-brand:focus-visible {
   outline: 2px solid var(--accent);
