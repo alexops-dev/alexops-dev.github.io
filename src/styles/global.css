@@ -200,6 +200,20 @@ a {
   color: var(--accent);
 }
 
+/* Two slow text-only cycles draw attention on arrival, then settle. */
+.site-nav-priority span {
+  animation: nav-text-pulse 12s ease-in-out 2;
+}
+
+@keyframes nav-text-pulse {
+  0%, 100% {
+    color: var(--muted);
+  }
+  50% {
+    color: var(--text);
+  }
+}
+
 .site-nav-link:focus-visible,
 .site-brand:focus-visible {
   outline: 2px solid var(--accent);
@@ -234,6 +248,10 @@ section[id],
 
   .site-nav-link {
     transition: none;
+  }
+
+  .site-nav-priority span {
+    animation: none;
   }
 }
 
