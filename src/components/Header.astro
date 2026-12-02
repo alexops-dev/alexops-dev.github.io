@@ -1,12 +1,12 @@
 ---
 const sections = [
-  { href: '#about', label: 'About' },
-  { href: '#certifications', label: 'Certifications', icon: 'M12 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10ZM8 12l-1 9 5-3 5 3-1-9' },
-  { href: '#skills', label: 'Skills', icon: 'm8 8-4 4 4 4m8-8 4 4-4 4M14 5l-4 14' },
-  { href: '#projects', label: 'Projects' },
-  { href: '#education', label: 'Education' },
-  { href: '#research', label: 'Research' },
-  { href: '#contact', label: 'Contact' },
+  { href: '#about', label: 'About', icon: 'M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM5 21v-2a7 7 0 0 1 14 0v2' },
+  { href: '#certifications', label: 'Certifications', priority: true, icon: 'M12 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10ZM8 12l-1 9 5-3 5 3-1-9' },
+  { href: '#skills', label: 'Skills', priority: true, icon: 'm8 8-4 4 4 4m8-8 4 4-4 4M14 5l-4 14' },
+  { href: '#projects', label: 'Projects', icon: 'M3 7V5h6l2 2h10v13H3V7Z' },
+  { href: '#education', label: 'Education', icon: 'm2 9 10-5 10 5-10 5L2 9Zm4 2v6c4 3 8 3 12 0v-6m4-2v7' },
+  { href: '#research', label: 'Research', icon: 'M14 3H5v18h14V8l-5-5Zm0 0v5h5M8 12h8M8 16h6' },
+  { href: '#contact', label: 'Contact', icon: 'M3 5h18v14H3V5Zm0 1 9 7 9-7' },
 ];
 ---
 
@@ -22,12 +22,10 @@ const sections = [
 
     <nav class="site-nav" aria-label="Main navigation">
       {sections.map((section) => (
-        <a class:list={['site-nav-link', { 'site-nav-highlight': Boolean(section.icon) }]} href={section.href}>
-          {section.icon && (
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d={section.icon} />
-            </svg>
-          )}
+        <a class:list={['site-nav-link', { 'site-nav-priority': Boolean(section.priority) }]} href={section.href}>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d={section.icon} />
+          </svg>
           <span>{section.label}</span>
         </a>
       ))}
