@@ -5,7 +5,7 @@ export const certifications = [
     description:
       'Workflow automation with GitHub Actions, including CI/CD pipelines, reusable workflows, custom actions, runners, and secure automation at enterprise scale.',
     skills: ['GitHub Actions', 'CI/CD', 'Automation', 'Workflows', 'Runners', 'Security'],
-    logo: '/images/certs/gh-actions.png',
+    logo: '/images/certs/gh-actions-2.png',
     credentialUrl: 'https://learn.microsoft.com/en-us/credentials/certifications/github-actions/',
     credentialLabel: 'Certification details',
   },

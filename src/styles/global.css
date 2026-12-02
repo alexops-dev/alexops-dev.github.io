@@ -190,6 +190,7 @@ a {
 
 /* Shared project and certification card styles. */
 
+.certifications-list,
 .projects-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 320px));
@@ -197,17 +198,7 @@ a {
   gap: 28px;
 }
 
-/* Keep certification rows left-aligned in priority order. */
-.certifications-list {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-start;
-  gap: 28px;
-}
-
 .cert-card {
-  flex: 1 1 260px;
-  max-width: 320px;
   min-width: 0;
   display: flex;
   flex-direction: column;
