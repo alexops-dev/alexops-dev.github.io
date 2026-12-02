@@ -1,11 +1,26 @@
-<header class="container" style="padding: 20px 0;">
-  <div class="card" style="padding: 14px 18px; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap;">
-    <a href="/" style="font-weight:800;">Alexandra Baga</a>
-    <nav style="display:flex; gap:16px; flex-wrap:wrap;">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+---
+const sections = [
+  { href: '#about', label: 'About' },
+  { href: '#certifications', label: 'Certifications' },
+  { href: '#skills', label: 'Skills' },
+  { href: '#projects', label: 'Projects' },
+  { href: '#contact', label: 'Contact' },
+];
+---
+
+<header class="container site-header">
+  <div class="site-nav-shell">
+    <a class="site-brand" href="#profile-name" aria-label="Alexandra Baga — back to introduction">
+      <span class="site-brand-mark" aria-hidden="true">AB</span>
+      <span>Alexandra Baga</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      {sections.map((section) => (
+        <a class:list={['site-nav-link', { 'site-nav-contact': section.href === '#contact' }]} href={section.href}>
+          {section.label}
+        </a>
+      ))}
     </nav>
   </div>
 </header>
