@@ -1,0 +1,44 @@
+---
+import { research } from '../data/research';
+---
+
+<section id="research">
+  <div class="container">
+    <span class="eyebrow">Research</span>
+    <h2>Research &amp; Publications</h2>
+    <p class="research-intro">
+      A selection of research papers, my master’s thesis, and project reports from my studies
+      at Freie Universität Berlin, my work at the Fraunhofer Institute, and my internship
+      at Berliner Hochschule für Technik. These works explore machine learning, computer vision,
+      connected devices, and security.
+    </p>
+
+    <div class="research-list">
+      {research.map((item) => (
+        <article class:list={['research-card', { 'research-featured': item.featured }]}>
+          <div class="research-type">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 3H5v18h14V8l-5-5Zm0 0v5h5M8 12h8M8 16h6" />
+            </svg>
+            <span>{item.type}</span>
+          </div>
+          <h3>{item.title}</h3>
+          <p class="research-context">{item.context}</p>
+          <p class="research-description">{item.description}</p>
+          <ul class="research-links" role="list">
+            {item.links.map((link) => (
+              <li>
+                <a href={link.url} target="_blank" rel="noopener noreferrer" aria-label={`${link.label}: ${item.title} (opens in a new tab)`}>
+                  <span>{link.label}</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
