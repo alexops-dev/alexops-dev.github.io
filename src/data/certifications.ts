@@ -1,5 +1,14 @@
 export const certifications = [
   {
+    title: 'Gemini Enterprise Deployment',
+    issuer: 'Google Cloud',
+    description:
+      'Certified Partner Specialist in deploying Gemini Enterprise, configuring identity providers and data connectors, integrating agents, and securing enterprise AI applications.',
+    skills: ['Gemini Enterprise', 'Google Cloud', 'Identity Providers', 'Data Connectors', 'AI Agents', 'Security'],
+    logo: '/images/certs/gemini-enterprise-deployment.png',
+    credentialUrl: 'https://www.credly.com/badges/4db07ad4-0163-4f05-ad14-8b1d9aea1830/public_url',
+  },
+  {
     title: 'GitHub Actions (GH-200)',
     issuer: 'GitHub / Microsoft',
     description:
@@ -57,8 +66,6 @@ export const certifications = [
     logo: '/images/certs/scrum_alliance_logo.jpeg',
     credentialUrl: 'https://learn.microsoft.com/',
   },
-  // Temporarily hidden. Remove this block comment to show the card again.
-  /*
   {
     title: 'AWS Certified Cloud Practitioner',
     issuer: 'Amazon Web Services',
@@ -68,5 +75,4 @@ export const certifications = [
     logo: '/images/certs/aws-logo.png',
     credentialUrl: 'https://www.credly.com/badges/04752089-48f0-4af3-afc6-c42cce0012e5/public_url',
   },
-  */
 ];
