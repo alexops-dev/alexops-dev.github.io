@@ -1,0 +1,38 @@
+<a
+  class="back-to-top"
+  href="#page-top"
+  aria-label="Back to top"
+  aria-hidden="true"
+  tabindex="-1"
+  data-back-to-top
+  hidden
+>
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="m6 11 6-6 6 6M12 5v14" />
+  </svg>
+</a>
+
+<script>
+  const link = document.querySelector<HTMLAnchorElement>('[data-back-to-top]');
+  const introduction = document.querySelector<HTMLElement>('.hero');
+
+  if (link && introduction) {
+    const mobile = window.matchMedia('(max-width: 800px)');
+
+    const updateVisibility = () => {
+      const visible = mobile.matches && introduction.getBoundingClientRect().bottom <= 0;
+      link.dataset.visible = String(visible);
+      link.setAttribute('aria-hidden', String(!visible));
+      link.tabIndex = visible ? 0 : -1;
+    };
+
+    updateVisibility();
+    link.hidden = false;
+
+    // Observe the introduction rather than running a handler on every scroll event.
+    const observer = new IntersectionObserver(updateVisibility);
+    observer.observe(introduction);
+    mobile.addEventListener('change', updateVisibility);
+    window.addEventListener('resize', updateVisibility, { passive: true });
+  }
+</script>
