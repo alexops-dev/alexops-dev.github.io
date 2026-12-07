@@ -61,7 +61,7 @@ export const certifications = [
     title: 'Certified Scrum Developer (CSD)',
     issuer: 'Scrum Alliance',
     description:
-      'Understanding of Azure cloud services, DevOps concepts, networking, identity management, and cloud architecture fundamentals.',
+      'Understanding of Scrum and agile software development, including team collaboration, test-driven development, refactoring, and continuous integration to deliver quality software incrementally.',
     skills: ['Azure', 'Cloud', 'DevOps'],
     logo: '/images/certs/scrum_alliance_logo.jpeg',
     credentialUrl: 'https://learn.microsoft.com/',
