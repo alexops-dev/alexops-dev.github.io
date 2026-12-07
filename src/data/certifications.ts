@@ -15,8 +15,7 @@ export const certifications = [
       'Workflow automation with GitHub Actions, including CI/CD pipelines, reusable workflows, custom actions, runners, and secure automation at enterprise scale.',
     skills: ['GitHub Actions', 'CI/CD', 'Automation', 'Workflows', 'Runners', 'Security'],
     logo: '/images/certs/gh-actions-2.png',
-    credentialUrl: 'https://learn.microsoft.com/en-us/credentials/certifications/github-actions/',
-    credentialLabel: 'Certification details',
+    credentialUrl: 'https://learn.microsoft.com/en-gb/users/alexandrabaga-0761/credentials/certification/github-actions?tab=credentials-tab&source=docs',
   },
   {
     title: 'AWS Solutions Architect - Associate',
