@@ -22,8 +22,8 @@ My experience includes supporting production deployments for an automotive platf
 - [HashiCorp Certified: Terraform Associate](https://www.credly.com/badges/7c2e7837-55d0-4c88-bea1-c91768839795/public_url)
 - [Linux Essentials](https://cs.lpi.org/caf/Xamman/certification/verify/LPI000617742/53beyvvyjp) · Linux Professional Institute
 - Microsoft Certified: Azure Fundamentals
-- Certified Scrum Developer (CSD) · Scrum Alliance
-- AWS Certified Cloud Practitioner
+- [Certified Scrum Developer (CSD)](https://app.badgecert.com/public/badges/kqiufcnb) · Scrum Alliance
+- [AWS Certified Cloud Practitioner](https://www.credly.com/badges/2e9912f8-2d1d-4085-95a4-23d439ab4b29/linked_in_profile)
 
 ## Education & research
 

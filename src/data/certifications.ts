@@ -63,7 +63,7 @@ export const certifications = [
       'Understanding of Scrum and agile software development, including team collaboration, test-driven development, refactoring, and continuous integration to deliver quality software incrementally.',
     skills: ['Azure', 'Cloud', 'DevOps'],
     logo: '/images/certs/scrum_alliance_logo.jpeg',
-    credentialUrl: 'https://learn.microsoft.com/',
+    credentialUrl: 'https://app.badgecert.com/public/badges/kqiufcnb',
   },
   {
     title: 'AWS Certified Cloud Practitioner',
@@ -72,6 +72,6 @@ export const certifications = [
       'Understanding of AWS Cloud services, networking, identity management, and cloud architecture fundamentals.',
     skills: ['AWS', 'Cloud', 'Hybrid'],
     logo: '/images/certs/aws-logo.png',
-    credentialUrl: 'https://www.credly.com/badges/04752089-48f0-4af3-afc6-c42cce0012e5/public_url',
+    credentialUrl: 'https://www.credly.com/badges/2e9912f8-2d1d-4085-95a4-23d439ab4b29/linked_in_profile',
   },
 ];
